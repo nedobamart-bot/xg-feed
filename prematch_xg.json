@@ -1,6 +1,1520 @@
 {
-  "updated_at": "2026-12-17T16:32:34.769106+00:00",
-  "source": "understat",
-  "season": "2026",
-  "teams": {}
+  "updated_at": "2026-12-17T16:51:57.331054+00:00",
+  "source": "football-data.co.uk_proxy",
+  "season": "2627",
+  "team_count": 168,
+  "teams": {
+    "Arsenal": {
+      "matches": 15,
+      "avg_xG": 1.68,
+      "avg_xGA": 1.2,
+      "avg_GF": 1.67,
+      "avg_GA": 0.8,
+      "avg_SOT": 5.0,
+      "league": "Premier League"
+    },
+    "Coventry": {
+      "matches": 15,
+      "avg_xG": 1.35,
+      "avg_xGA": 1.87,
+      "avg_GF": 1.07,
+      "avg_GA": 2.2,
+      "avg_SOT": 3.8,
+      "league": "Premier League"
+    },
+    "Hull": {
+      "matches": 15,
+      "avg_xG": 1.28,
+      "avg_xGA": 1.88,
+      "avg_GF": 1.4,
+      "avg_GA": 0.93,
+      "avg_SOT": 3.73,
+      "league": "Premier League"
+    },
+    "Man United": {
+      "matches": 15,
+      "avg_xG": 2.12,
+      "avg_xGA": 1.71,
+      "avg_GF": 1.27,
+      "avg_GA": 2.13,
+      "avg_SOT": 5.73,
+      "league": "Premier League"
+    },
+    "Everton": {
+      "matches": 15,
+      "avg_xG": 1.59,
+      "avg_xGA": 1.67,
+      "avg_GF": 1.13,
+      "avg_GA": 1.4,
+      "avg_SOT": 4.53,
+      "league": "Premier League"
+    },
+    "Crystal Palace": {
+      "matches": 15,
+      "avg_xG": 1.28,
+      "avg_xGA": 2.26,
+      "avg_GF": 1.33,
+      "avg_GA": 2.4,
+      "avg_SOT": 3.8,
+      "league": "Premier League"
+    },
+    "Ipswich": {
+      "matches": 15,
+      "avg_xG": 1.25,
+      "avg_xGA": 1.9,
+      "avg_GF": 1.2,
+      "avg_GA": 2.07,
+      "avg_SOT": 3.47,
+      "league": "Premier League"
+    },
+    "Sunderland": {
+      "matches": 15,
+      "avg_xG": 1.16,
+      "avg_xGA": 1.61,
+      "avg_GF": 0.8,
+      "avg_GA": 1.53,
+      "avg_SOT": 3.07,
+      "league": "Premier League"
+    },
+    "Nott'm Forest": {
+      "matches": 15,
+      "avg_xG": 1.5,
+      "avg_xGA": 1.26,
+      "avg_GF": 1.0,
+      "avg_GA": 1.33,
+      "avg_SOT": 3.67,
+      "league": "Premier League"
+    },
+    "Leeds": {
+      "matches": 15,
+      "avg_xG": 1.4,
+      "avg_xGA": 1.43,
+      "avg_GF": 1.27,
+      "avg_GA": 0.8,
+      "avg_SOT": 3.73,
+      "league": "Premier League"
+    },
+    "Brentford": {
+      "matches": 15,
+      "avg_xG": 1.47,
+      "avg_xGA": 1.79,
+      "avg_GF": 1.87,
+      "avg_GA": 0.87,
+      "avg_SOT": 3.93,
+      "league": "Premier League"
+    },
+    "Tottenham": {
+      "matches": 15,
+      "avg_xG": 1.67,
+      "avg_xGA": 1.24,
+      "avg_GF": 1.07,
+      "avg_GA": 1.0,
+      "avg_SOT": 4.53,
+      "league": "Premier League"
+    },
+    "Brighton": {
+      "matches": 15,
+      "avg_xG": 1.9,
+      "avg_xGA": 1.22,
+      "avg_GF": 1.87,
+      "avg_GA": 0.73,
+      "avg_SOT": 5.2,
+      "league": "Premier League"
+    },
+    "Aston Villa": {
+      "matches": 15,
+      "avg_xG": 1.6,
+      "avg_xGA": 1.6,
+      "avg_GF": 1.8,
+      "avg_GA": 1.53,
+      "avg_SOT": 4.47,
+      "league": "Premier League"
+    },
+    "Man City": {
+      "matches": 15,
+      "avg_xG": 1.78,
+      "avg_xGA": 1.26,
+      "avg_GF": 2.0,
+      "avg_GA": 1.33,
+      "avg_SOT": 5.2,
+      "league": "Premier League"
+    },
+    "Bournemouth": {
+      "matches": 15,
+      "avg_xG": 1.78,
+      "avg_xGA": 1.25,
+      "avg_GF": 1.4,
+      "avg_GA": 1.4,
+      "avg_SOT": 5.13,
+      "league": "Premier League"
+    },
+    "Newcastle": {
+      "matches": 15,
+      "avg_xG": 1.29,
+      "avg_xGA": 1.73,
+      "avg_GF": 1.4,
+      "avg_GA": 1.33,
+      "avg_SOT": 3.4,
+      "league": "Premier League"
+    },
+    "Liverpool": {
+      "matches": 15,
+      "avg_xG": 1.9,
+      "avg_xGA": 1.39,
+      "avg_GF": 1.4,
+      "avg_GA": 1.0,
+      "avg_SOT": 5.13,
+      "league": "Premier League"
+    },
+    "Fulham": {
+      "matches": 15,
+      "avg_xG": 1.57,
+      "avg_xGA": 1.48,
+      "avg_GF": 1.0,
+      "avg_GA": 1.33,
+      "avg_SOT": 4.53,
+      "league": "Premier League"
+    },
+    "Chelsea": {
+      "matches": 15,
+      "avg_xG": 1.86,
+      "avg_xGA": 1.65,
+      "avg_GF": 2.0,
+      "avg_GA": 1.8,
+      "avg_SOT": 5.73,
+      "league": "Premier League"
+    },
+    "Alaves": {
+      "matches": 16,
+      "avg_xG": 1.53,
+      "avg_xGA": 1.53,
+      "avg_GF": 1.56,
+      "avg_GA": 1.5,
+      "avg_SOT": 4.44,
+      "league": "La Liga"
+    },
+    "Getafe": {
+      "matches": 16,
+      "avg_xG": 1.08,
+      "avg_xGA": 1.73,
+      "avg_GF": 0.5,
+      "avg_GA": 1.62,
+      "avg_SOT": 2.62,
+      "league": "La Liga"
+    },
+    "Sevilla": {
+      "matches": 16,
+      "avg_xG": 1.62,
+      "avg_xGA": 1.47,
+      "avg_GF": 1.75,
+      "avg_GA": 1.44,
+      "avg_SOT": 4.88,
+      "league": "La Liga"
+    },
+    "Vallecano": {
+      "matches": 16,
+      "avg_xG": 1.73,
+      "avg_xGA": 1.75,
+      "avg_GF": 1.12,
+      "avg_GA": 1.88,
+      "avg_SOT": 4.81,
+      "league": "La Liga"
+    },
+    "Santander": {
+      "matches": 16,
+      "avg_xG": 1.7,
+      "avg_xGA": 2.11,
+      "avg_GF": 1.56,
+      "avg_GA": 2.25,
+      "avg_SOT": 5.19,
+      "league": "La Liga"
+    },
+    "Villarreal": {
+      "matches": 16,
+      "avg_xG": 1.9,
+      "avg_xGA": 1.32,
+      "avg_GF": 1.62,
+      "avg_GA": 1.25,
+      "avg_SOT": 5.56,
+      "league": "La Liga"
+    },
+    "Espanol": {
+      "matches": 16,
+      "avg_xG": 1.33,
+      "avg_xGA": 1.66,
+      "avg_GF": 1.06,
+      "avg_GA": 1.06,
+      "avg_SOT": 3.62,
+      "league": "La Liga"
+    },
+    "Levante": {
+      "matches": 16,
+      "avg_xG": 1.42,
+      "avg_xGA": 1.84,
+      "avg_GF": 1.38,
+      "avg_GA": 1.88,
+      "avg_SOT": 3.81,
+      "league": "La Liga"
+    },
+    "La Coruna": {
+      "matches": 16,
+      "avg_xG": 1.36,
+      "avg_xGA": 1.75,
+      "avg_GF": 1.25,
+      "avg_GA": 1.5,
+      "avg_SOT": 4.06,
+      "league": "La Liga"
+    },
+    "Elche": {
+      "matches": 16,
+      "avg_xG": 1.38,
+      "avg_xGA": 1.58,
+      "avg_GF": 1.06,
+      "avg_GA": 1.62,
+      "avg_SOT": 4.0,
+      "league": "La Liga"
+    },
+    "Ath Madrid": {
+      "matches": 17,
+      "avg_xG": 1.96,
+      "avg_xGA": 1.34,
+      "avg_GF": 2.18,
+      "avg_GA": 1.29,
+      "avg_SOT": 5.82,
+      "league": "La Liga"
+    },
+    "Malaga": {
+      "matches": 16,
+      "avg_xG": 1.18,
+      "avg_xGA": 2.08,
+      "avg_GF": 0.81,
+      "avg_GA": 2.5,
+      "avg_SOT": 3.19,
+      "league": "La Liga"
+    },
+    "Betis": {
+      "matches": 16,
+      "avg_xG": 2.03,
+      "avg_xGA": 1.82,
+      "avg_GF": 1.75,
+      "avg_GA": 1.44,
+      "avg_SOT": 6.06,
+      "league": "La Liga"
+    },
+    "Sociedad": {
+      "matches": 17,
+      "avg_xG": 1.77,
+      "avg_xGA": 1.88,
+      "avg_GF": 1.65,
+      "avg_GA": 2.0,
+      "avg_SOT": 5.06,
+      "league": "La Liga"
+    },
+    "Ath Bilbao": {
+      "matches": 16,
+      "avg_xG": 1.7,
+      "avg_xGA": 1.31,
+      "avg_GF": 1.62,
+      "avg_GA": 1.06,
+      "avg_SOT": 4.62,
+      "league": "La Liga"
+    },
+    "Valencia": {
+      "matches": 16,
+      "avg_xG": 1.03,
+      "avg_xGA": 1.78,
+      "avg_GF": 0.94,
+      "avg_GA": 1.44,
+      "avg_SOT": 2.81,
+      "league": "La Liga"
+    },
+    "Celta": {
+      "matches": 16,
+      "avg_xG": 1.25,
+      "avg_xGA": 1.58,
+      "avg_GF": 0.88,
+      "avg_GA": 1.19,
+      "avg_SOT": 3.56,
+      "league": "La Liga"
+    },
+    "Real Madrid": {
+      "matches": 17,
+      "avg_xG": 2.37,
+      "avg_xGA": 1.32,
+      "avg_GF": 2.59,
+      "avg_GA": 0.82,
+      "avg_SOT": 7.29,
+      "league": "La Liga"
+    },
+    "Barcelona": {
+      "matches": 17,
+      "avg_xG": 2.66,
+      "avg_xGA": 1.06,
+      "avg_GF": 4.0,
+      "avg_GA": 1.06,
+      "avg_SOT": 8.18,
+      "league": "La Liga"
+    },
+    "Osasuna": {
+      "matches": 16,
+      "avg_xG": 1.29,
+      "avg_xGA": 1.6,
+      "avg_GF": 1.0,
+      "avg_GA": 1.81,
+      "avg_SOT": 3.69,
+      "league": "La Liga"
+    },
+    "Bayern Munich": {
+      "matches": 13,
+      "avg_xG": 2.52,
+      "avg_xGA": 1.3,
+      "avg_GF": 2.46,
+      "avg_GA": 1.0,
+      "avg_SOT": 7.38,
+      "league": "Bundesliga"
+    },
+    "Stuttgart": {
+      "matches": 13,
+      "avg_xG": 2.02,
+      "avg_xGA": 2.14,
+      "avg_GF": 1.62,
+      "avg_GA": 1.77,
+      "avg_SOT": 5.69,
+      "league": "Bundesliga"
+    },
+    "Elversberg": {
+      "matches": 13,
+      "avg_xG": 1.76,
+      "avg_xGA": 1.85,
+      "avg_GF": 2.0,
+      "avg_GA": 2.08,
+      "avg_SOT": 5.38,
+      "league": "Bundesliga"
+    },
+    "Leverkusen": {
+      "matches": 13,
+      "avg_xG": 2.3,
+      "avg_xGA": 1.43,
+      "avg_GF": 2.46,
+      "avg_GA": 1.46,
+      "avg_SOT": 6.62,
+      "league": "Bundesliga"
+    },
+    "FC Koln": {
+      "matches": 13,
+      "avg_xG": 1.75,
+      "avg_xGA": 1.9,
+      "avg_GF": 1.54,
+      "avg_GA": 1.38,
+      "avg_SOT": 5.15,
+      "league": "Bundesliga"
+    },
+    "Hoffenheim": {
+      "matches": 13,
+      "avg_xG": 1.85,
+      "avg_xGA": 1.68,
+      "avg_GF": 1.54,
+      "avg_GA": 1.85,
+      "avg_SOT": 5.08,
+      "league": "Bundesliga"
+    },
+    "Mainz": {
+      "matches": 13,
+      "avg_xG": 1.83,
+      "avg_xGA": 1.89,
+      "avg_GF": 1.92,
+      "avg_GA": 2.15,
+      "avg_SOT": 5.38,
+      "league": "Bundesliga"
+    },
+    "Paderborn": {
+      "matches": 13,
+      "avg_xG": 1.53,
+      "avg_xGA": 2.0,
+      "avg_GF": 1.31,
+      "avg_GA": 1.62,
+      "avg_SOT": 4.08,
+      "league": "Bundesliga"
+    },
+    "RB Leipzig": {
+      "matches": 13,
+      "avg_xG": 2.38,
+      "avg_xGA": 2.0,
+      "avg_GF": 2.77,
+      "avg_GA": 1.77,
+      "avg_SOT": 7.08,
+      "league": "Bundesliga"
+    },
+    "M'gladbach": {
+      "matches": 13,
+      "avg_xG": 1.68,
+      "avg_xGA": 2.47,
+      "avg_GF": 1.38,
+      "avg_GA": 2.62,
+      "avg_SOT": 4.62,
+      "league": "Bundesliga"
+    },
+    "Union Berlin": {
+      "matches": 13,
+      "avg_xG": 1.27,
+      "avg_xGA": 2.3,
+      "avg_GF": 0.85,
+      "avg_GA": 2.46,
+      "avg_SOT": 3.54,
+      "league": "Bundesliga"
+    },
+    "Ein Frankfurt": {
+      "matches": 13,
+      "avg_xG": 1.99,
+      "avg_xGA": 1.89,
+      "avg_GF": 1.69,
+      "avg_GA": 1.92,
+      "avg_SOT": 5.77,
+      "league": "Bundesliga"
+    },
+    "Dortmund": {
+      "matches": 13,
+      "avg_xG": 1.75,
+      "avg_xGA": 1.49,
+      "avg_GF": 1.77,
+      "avg_GA": 0.85,
+      "avg_SOT": 5.08,
+      "league": "Bundesliga"
+    },
+    "Hamburg": {
+      "matches": 13,
+      "avg_xG": 1.43,
+      "avg_xGA": 1.94,
+      "avg_GF": 1.0,
+      "avg_GA": 2.15,
+      "avg_SOT": 4.08,
+      "league": "Bundesliga"
+    },
+    "Freiburg": {
+      "matches": 13,
+      "avg_xG": 1.77,
+      "avg_xGA": 1.23,
+      "avg_GF": 2.15,
+      "avg_GA": 1.08,
+      "avg_SOT": 5.15,
+      "league": "Bundesliga"
+    },
+    "Werder Bremen": {
+      "matches": 13,
+      "avg_xG": 2.01,
+      "avg_xGA": 1.85,
+      "avg_GF": 1.92,
+      "avg_GA": 1.77,
+      "avg_SOT": 6.15,
+      "league": "Bundesliga"
+    },
+    "Augsburg": {
+      "matches": 13,
+      "avg_xG": 2.26,
+      "avg_xGA": 1.93,
+      "avg_GF": 2.38,
+      "avg_GA": 1.92,
+      "avg_SOT": 6.92,
+      "league": "Bundesliga"
+    },
+    "Schalke 04": {
+      "matches": 13,
+      "avg_xG": 1.27,
+      "avg_xGA": 2.07,
+      "avg_GF": 0.69,
+      "avg_GA": 1.62,
+      "avg_SOT": 3.46,
+      "league": "Bundesliga"
+    },
+    "Inter": {
+      "matches": 15,
+      "avg_xG": 2.45,
+      "avg_xGA": 1.39,
+      "avg_GF": 2.87,
+      "avg_GA": 1.6,
+      "avg_SOT": 6.93,
+      "league": "Serie A"
+    },
+    "Monza": {
+      "matches": 15,
+      "avg_xG": 1.64,
+      "avg_xGA": 1.82,
+      "avg_GF": 1.6,
+      "avg_GA": 2.0,
+      "avg_SOT": 5.0,
+      "league": "Serie A"
+    },
+    "Udinese": {
+      "matches": 15,
+      "avg_xG": 1.51,
+      "avg_xGA": 2.0,
+      "avg_GF": 1.07,
+      "avg_GA": 2.2,
+      "avg_SOT": 4.07,
+      "league": "Serie A"
+    },
+    "Como": {
+      "matches": 15,
+      "avg_xG": 2.03,
+      "avg_xGA": 1.19,
+      "avg_GF": 1.67,
+      "avg_GA": 0.87,
+      "avg_SOT": 5.73,
+      "league": "Serie A"
+    },
+    "Genoa": {
+      "matches": 15,
+      "avg_xG": 1.22,
+      "avg_xGA": 1.77,
+      "avg_GF": 1.0,
+      "avg_GA": 1.67,
+      "avg_SOT": 3.2,
+      "league": "Serie A"
+    },
+    "Napoli": {
+      "matches": 15,
+      "avg_xG": 2.06,
+      "avg_xGA": 1.52,
+      "avg_GF": 1.33,
+      "avg_GA": 1.07,
+      "avg_SOT": 6.13,
+      "league": "Serie A"
+    },
+    "Parma": {
+      "matches": 15,
+      "avg_xG": 1.15,
+      "avg_xGA": 2.17,
+      "avg_GF": 0.73,
+      "avg_GA": 1.73,
+      "avg_SOT": 3.13,
+      "league": "Serie A"
+    },
+    "Cagliari": {
+      "matches": 15,
+      "avg_xG": 1.27,
+      "avg_xGA": 2.03,
+      "avg_GF": 0.73,
+      "avg_GA": 1.4,
+      "avg_SOT": 3.67,
+      "league": "Serie A"
+    },
+    "Frosinone": {
+      "matches": 15,
+      "avg_xG": 2.43,
+      "avg_xGA": 2.12,
+      "avg_GF": 2.33,
+      "avg_GA": 1.73,
+      "avg_SOT": 7.2,
+      "league": "Serie A"
+    },
+    "Juventus": {
+      "matches": 15,
+      "avg_xG": 1.76,
+      "avg_xGA": 1.08,
+      "avg_GF": 1.6,
+      "avg_GA": 1.13,
+      "avg_SOT": 5.0,
+      "league": "Serie A"
+    },
+    "Venezia": {
+      "matches": 15,
+      "avg_xG": 1.52,
+      "avg_xGA": 1.92,
+      "avg_GF": 0.67,
+      "avg_GA": 1.73,
+      "avg_SOT": 3.93,
+      "league": "Serie A"
+    },
+    "Lecce": {
+      "matches": 15,
+      "avg_xG": 1.5,
+      "avg_xGA": 1.76,
+      "avg_GF": 0.93,
+      "avg_GA": 1.87,
+      "avg_SOT": 4.47,
+      "league": "Serie A"
+    },
+    "Atalanta": {
+      "matches": 15,
+      "avg_xG": 1.88,
+      "avg_xGA": 2.01,
+      "avg_GF": 1.87,
+      "avg_GA": 1.8,
+      "avg_SOT": 5.93,
+      "league": "Serie A"
+    },
+    "Sassuolo": {
+      "matches": 15,
+      "avg_xG": 1.48,
+      "avg_xGA": 2.19,
+      "avg_GF": 1.2,
+      "avg_GA": 2.2,
+      "avg_SOT": 4.13,
+      "league": "Serie A"
+    },
+    "Torino": {
+      "matches": 15,
+      "avg_xG": 1.32,
+      "avg_xGA": 1.79,
+      "avg_GF": 1.4,
+      "avg_GA": 1.67,
+      "avg_SOT": 3.8,
+      "league": "Serie A"
+    },
+    "Milan": {
+      "matches": 15,
+      "avg_xG": 1.57,
+      "avg_xGA": 1.39,
+      "avg_GF": 2.07,
+      "avg_GA": 1.0,
+      "avg_SOT": 4.8,
+      "league": "Serie A"
+    },
+    "Bologna": {
+      "matches": 15,
+      "avg_xG": 1.62,
+      "avg_xGA": 1.38,
+      "avg_GF": 1.27,
+      "avg_GA": 1.13,
+      "avg_SOT": 4.67,
+      "league": "Serie A"
+    },
+    "Lazio": {
+      "matches": 15,
+      "avg_xG": 1.6,
+      "avg_xGA": 1.5,
+      "avg_GF": 2.27,
+      "avg_GA": 0.87,
+      "avg_SOT": 4.6,
+      "league": "Serie A"
+    },
+    "Roma": {
+      "matches": 15,
+      "avg_xG": 2.23,
+      "avg_xGA": 1.47,
+      "avg_GF": 2.73,
+      "avg_GA": 0.93,
+      "avg_SOT": 6.33,
+      "league": "Serie A"
+    },
+    "Fiorentina": {
+      "matches": 15,
+      "avg_xG": 1.9,
+      "avg_xGA": 1.65,
+      "avg_GF": 1.33,
+      "avg_GA": 2.07,
+      "avg_SOT": 5.4,
+      "league": "Serie A"
+    },
+    "Marseille": {
+      "matches": 14,
+      "avg_xG": 1.58,
+      "avg_xGA": 1.99,
+      "avg_GF": 2.07,
+      "avg_GA": 1.29,
+      "avg_SOT": 4.64,
+      "league": "Ligue 1"
+    },
+    "Strasbourg": {
+      "matches": 14,
+      "avg_xG": 1.84,
+      "avg_xGA": 1.62,
+      "avg_GF": 1.5,
+      "avg_GA": 1.93,
+      "avg_SOT": 5.57,
+      "league": "Ligue 1"
+    },
+    "Lens": {
+      "matches": 14,
+      "avg_xG": 1.9,
+      "avg_xGA": 1.48,
+      "avg_GF": 1.79,
+      "avg_GA": 1.43,
+      "avg_SOT": 5.71,
+      "league": "Ligue 1"
+    },
+    "Auxerre": {
+      "matches": 14,
+      "avg_xG": 1.36,
+      "avg_xGA": 1.84,
+      "avg_GF": 1.14,
+      "avg_GA": 2.07,
+      "avg_SOT": 4.07,
+      "league": "Ligue 1"
+    },
+    "Le Mans": {
+      "matches": 14,
+      "avg_xG": 1.32,
+      "avg_xGA": 1.79,
+      "avg_GF": 1.21,
+      "avg_GA": 1.71,
+      "avg_SOT": 3.79,
+      "league": "Ligue 1"
+    },
+    "Brest": {
+      "matches": 14,
+      "avg_xG": 1.8,
+      "avg_xGA": 1.46,
+      "avg_GF": 1.64,
+      "avg_GA": 1.21,
+      "avg_SOT": 5.14,
+      "league": "Ligue 1"
+    },
+    "Nice": {
+      "matches": 14,
+      "avg_xG": 1.49,
+      "avg_xGA": 1.65,
+      "avg_GF": 1.57,
+      "avg_GA": 1.36,
+      "avg_SOT": 4.36,
+      "league": "Ligue 1"
+    },
+    "Lorient": {
+      "matches": 14,
+      "avg_xG": 1.25,
+      "avg_xGA": 1.63,
+      "avg_GF": 1.0,
+      "avg_GA": 0.79,
+      "avg_SOT": 3.36,
+      "league": "Ligue 1"
+    },
+    "Toulouse": {
+      "matches": 14,
+      "avg_xG": 1.51,
+      "avg_xGA": 1.6,
+      "avg_GF": 1.43,
+      "avg_GA": 1.43,
+      "avg_SOT": 4.57,
+      "league": "Ligue 1"
+    },
+    "Lyon": {
+      "matches": 14,
+      "avg_xG": 1.59,
+      "avg_xGA": 1.56,
+      "avg_GF": 1.43,
+      "avg_GA": 1.07,
+      "avg_SOT": 4.64,
+      "league": "Ligue 1"
+    },
+    "Troyes": {
+      "matches": 14,
+      "avg_xG": 1.38,
+      "avg_xGA": 1.48,
+      "avg_GF": 0.93,
+      "avg_GA": 1.71,
+      "avg_SOT": 3.5,
+      "league": "Ligue 1"
+    },
+    "Paris FC": {
+      "matches": 14,
+      "avg_xG": 1.83,
+      "avg_xGA": 1.09,
+      "avg_GF": 1.5,
+      "avg_GA": 0.93,
+      "avg_SOT": 5.57,
+      "league": "Ligue 1"
+    },
+    "Angers": {
+      "matches": 14,
+      "avg_xG": 1.16,
+      "avg_xGA": 2.07,
+      "avg_GF": 0.93,
+      "avg_GA": 2.14,
+      "avg_SOT": 3.07,
+      "league": "Ligue 1"
+    },
+    "Lille": {
+      "matches": 14,
+      "avg_xG": 1.56,
+      "avg_xGA": 1.61,
+      "avg_GF": 1.14,
+      "avg_GA": 0.93,
+      "avg_SOT": 4.64,
+      "league": "Ligue 1"
+    },
+    "Le Havre": {
+      "matches": 14,
+      "avg_xG": 1.61,
+      "avg_xGA": 1.9,
+      "avg_GF": 1.0,
+      "avg_GA": 2.0,
+      "avg_SOT": 4.43,
+      "league": "Ligue 1"
+    },
+    "Monaco": {
+      "matches": 14,
+      "avg_xG": 1.47,
+      "avg_xGA": 1.6,
+      "avg_GF": 1.5,
+      "avg_GA": 1.29,
+      "avg_SOT": 4.36,
+      "league": "Ligue 1"
+    },
+    "Rennes": {
+      "matches": 14,
+      "avg_xG": 2.15,
+      "avg_xGA": 1.68,
+      "avg_GF": 2.29,
+      "avg_GA": 2.14,
+      "avg_SOT": 6.36,
+      "league": "Ligue 1"
+    },
+    "Paris SG": {
+      "matches": 14,
+      "avg_xG": 2.46,
+      "avg_xGA": 1.21,
+      "avg_GF": 2.21,
+      "avg_GA": 0.86,
+      "avg_SOT": 7.5,
+      "league": "Ligue 1"
+    },
+    "Cambuur": {
+      "matches": 16,
+      "avg_xG": 1.7,
+      "avg_xGA": 1.88,
+      "avg_GF": 2.0,
+      "avg_GA": 2.19,
+      "avg_SOT": 5.12,
+      "league": "Eredivisie"
+    },
+    "Excelsior": {
+      "matches": 15,
+      "avg_xG": 1.37,
+      "avg_xGA": 1.79,
+      "avg_GF": 1.47,
+      "avg_GA": 2.07,
+      "avg_SOT": 4.07,
+      "league": "Eredivisie"
+    },
+    "Nijmegen": {
+      "matches": 16,
+      "avg_xG": 1.77,
+      "avg_xGA": 1.34,
+      "avg_GF": 1.56,
+      "avg_GA": 1.62,
+      "avg_SOT": 4.88,
+      "league": "Eredivisie"
+    },
+    "Telstar": {
+      "matches": 16,
+      "avg_xG": 1.33,
+      "avg_xGA": 2.13,
+      "avg_GF": 1.31,
+      "avg_GA": 2.12,
+      "avg_SOT": 3.69,
+      "league": "Eredivisie"
+    },
+    "Go Ahead Eagles": {
+      "matches": 16,
+      "avg_xG": 1.92,
+      "avg_xGA": 1.82,
+      "avg_GF": 1.69,
+      "avg_GA": 2.31,
+      "avg_SOT": 5.88,
+      "league": "Eredivisie"
+    },
+    "Willem II": {
+      "matches": 16,
+      "avg_xG": 1.07,
+      "avg_xGA": 2.43,
+      "avg_GF": 0.88,
+      "avg_GA": 2.69,
+      "avg_SOT": 2.75,
+      "league": "Eredivisie"
+    },
+    "PSV Eindhoven": {
+      "matches": 16,
+      "avg_xG": 2.33,
+      "avg_xGA": 1.56,
+      "avg_GF": 3.38,
+      "avg_GA": 1.12,
+      "avg_SOT": 7.0,
+      "league": "Eredivisie"
+    },
+    "For Sittard": {
+      "matches": 16,
+      "avg_xG": 1.26,
+      "avg_xGA": 2.11,
+      "avg_GF": 1.38,
+      "avg_GA": 1.44,
+      "avg_SOT": 3.75,
+      "league": "Eredivisie"
+    },
+    "AZ Alkmaar": {
+      "matches": 16,
+      "avg_xG": 2.06,
+      "avg_xGA": 1.11,
+      "avg_GF": 1.94,
+      "avg_GA": 1.31,
+      "avg_SOT": 6.12,
+      "league": "Eredivisie"
+    },
+    "Den Haag": {
+      "matches": 15,
+      "avg_xG": 1.45,
+      "avg_xGA": 2.08,
+      "avg_GF": 1.27,
+      "avg_GA": 2.13,
+      "avg_SOT": 4.07,
+      "league": "Eredivisie"
+    },
+    "Sparta Rotterdam": {
+      "matches": 15,
+      "avg_xG": 1.6,
+      "avg_xGA": 2.04,
+      "avg_GF": 1.6,
+      "avg_GA": 2.6,
+      "avg_SOT": 4.73,
+      "league": "Eredivisie"
+    },
+    "Feyenoord": {
+      "matches": 16,
+      "avg_xG": 2.4,
+      "avg_xGA": 1.55,
+      "avg_GF": 2.75,
+      "avg_GA": 1.75,
+      "avg_SOT": 7.31,
+      "league": "Eredivisie"
+    },
+    "Groningen": {
+      "matches": 16,
+      "avg_xG": 2.1,
+      "avg_xGA": 1.91,
+      "avg_GF": 2.38,
+      "avg_GA": 2.38,
+      "avg_SOT": 6.5,
+      "league": "Eredivisie"
+    },
+    "Utrecht": {
+      "matches": 16,
+      "avg_xG": 1.63,
+      "avg_xGA": 2.24,
+      "avg_GF": 1.75,
+      "avg_GA": 2.75,
+      "avg_SOT": 4.88,
+      "league": "Eredivisie"
+    },
+    "Zwolle": {
+      "matches": 16,
+      "avg_xG": 1.49,
+      "avg_xGA": 2.2,
+      "avg_GF": 1.06,
+      "avg_GA": 1.75,
+      "avg_SOT": 4.19,
+      "league": "Eredivisie"
+    },
+    "Ajax": {
+      "matches": 16,
+      "avg_xG": 2.38,
+      "avg_xGA": 1.41,
+      "avg_GF": 2.62,
+      "avg_GA": 1.06,
+      "avg_SOT": 7.0,
+      "league": "Eredivisie"
+    },
+    "Heerenveen": {
+      "matches": 16,
+      "avg_xG": 1.96,
+      "avg_xGA": 1.53,
+      "avg_GF": 2.12,
+      "avg_GA": 1.19,
+      "avg_SOT": 5.94,
+      "league": "Eredivisie"
+    },
+    "Twente": {
+      "matches": 15,
+      "avg_xG": 2.47,
+      "avg_xGA": 1.17,
+      "avg_GF": 2.33,
+      "avg_GA": 1.07,
+      "avg_SOT": 7.13,
+      "league": "Eredivisie"
+    },
+    "Club Brugge": {
+      "matches": 14,
+      "avg_xG": 2.27,
+      "avg_xGA": 1.29,
+      "avg_GF": 2.5,
+      "avg_GA": 1.0,
+      "avg_SOT": 6.64,
+      "league": "Pro League"
+    },
+    "Kortrijk": {
+      "matches": 14,
+      "avg_xG": 1.25,
+      "avg_xGA": 1.86,
+      "avg_GF": 0.5,
+      "avg_GA": 1.93,
+      "avg_SOT": 3.36,
+      "league": "Pro League"
+    },
+    "Standard": {
+      "matches": 14,
+      "avg_xG": 1.7,
+      "avg_xGA": 1.73,
+      "avg_GF": 1.79,
+      "avg_GA": 1.57,
+      "avg_SOT": 4.93,
+      "league": "Pro League"
+    },
+    "Cercle Brugge": {
+      "matches": 14,
+      "avg_xG": 1.47,
+      "avg_xGA": 1.84,
+      "avg_GF": 1.29,
+      "avg_GA": 1.86,
+      "avg_SOT": 4.14,
+      "league": "Pro League"
+    },
+    "St Truiden": {
+      "matches": 14,
+      "avg_xG": 2.01,
+      "avg_xGA": 1.55,
+      "avg_GF": 2.07,
+      "avg_GA": 2.07,
+      "avg_SOT": 5.71,
+      "league": "Pro League"
+    },
+    "Lommel SK": {
+      "matches": 14,
+      "avg_xG": 1.29,
+      "avg_xGA": 1.9,
+      "avg_GF": 1.21,
+      "avg_GA": 1.21,
+      "avg_SOT": 3.57,
+      "league": "Pro League"
+    },
+    "Westerlo": {
+      "matches": 14,
+      "avg_xG": 1.68,
+      "avg_xGA": 1.96,
+      "avg_GF": 1.93,
+      "avg_GA": 2.5,
+      "avg_SOT": 4.86,
+      "league": "Pro League"
+    },
+    "St. Gilloise": {
+      "matches": 14,
+      "avg_xG": 2.26,
+      "avg_xGA": 1.03,
+      "avg_GF": 2.71,
+      "avg_GA": 0.57,
+      "avg_SOT": 6.79,
+      "league": "Pro League"
+    },
+    "Gent": {
+      "matches": 14,
+      "avg_xG": 1.55,
+      "avg_xGA": 1.59,
+      "avg_GF": 1.64,
+      "avg_GA": 0.86,
+      "avg_SOT": 4.71,
+      "league": "Pro League"
+    },
+    "Mechelen": {
+      "matches": 14,
+      "avg_xG": 1.24,
+      "avg_xGA": 1.77,
+      "avg_GF": 1.07,
+      "avg_GA": 2.29,
+      "avg_SOT": 3.36,
+      "league": "Pro League"
+    },
+    "Charleroi": {
+      "matches": 14,
+      "avg_xG": 1.93,
+      "avg_xGA": 1.41,
+      "avg_GF": 2.0,
+      "avg_GA": 1.29,
+      "avg_SOT": 5.5,
+      "league": "Pro League"
+    },
+    "Oud-Heverlee Leuven": {
+      "matches": 14,
+      "avg_xG": 1.55,
+      "avg_xGA": 1.67,
+      "avg_GF": 1.14,
+      "avg_GA": 1.43,
+      "avg_SOT": 3.93,
+      "league": "Pro League"
+    },
+    "Waregem": {
+      "matches": 14,
+      "avg_xG": 1.61,
+      "avg_xGA": 1.72,
+      "avg_GF": 1.43,
+      "avg_GA": 1.71,
+      "avg_SOT": 4.71,
+      "league": "Pro League"
+    },
+    "Genk": {
+      "matches": 14,
+      "avg_xG": 1.65,
+      "avg_xGA": 1.49,
+      "avg_GF": 1.71,
+      "avg_GA": 1.43,
+      "avg_SOT": 4.5,
+      "league": "Pro League"
+    },
+    "Anderlecht": {
+      "matches": 14,
+      "avg_xG": 1.86,
+      "avg_xGA": 1.36,
+      "avg_GF": 1.36,
+      "avg_GA": 0.86,
+      "avg_SOT": 5.14,
+      "league": "Pro League"
+    },
+    "RAAL La Louviere": {
+      "matches": 14,
+      "avg_xG": 1.39,
+      "avg_xGA": 1.77,
+      "avg_GF": 1.21,
+      "avg_GA": 2.07,
+      "avg_SOT": 3.86,
+      "league": "Pro League"
+    },
+    "Antwerp": {
+      "matches": 14,
+      "avg_xG": 1.61,
+      "avg_xGA": 2.12,
+      "avg_GF": 1.57,
+      "avg_GA": 2.07,
+      "avg_SOT": 4.5,
+      "league": "Pro League"
+    },
+    "Beveren": {
+      "matches": 14,
+      "avg_xG": 1.5,
+      "avg_xGA": 1.73,
+      "avg_GF": 1.21,
+      "avg_GA": 1.64,
+      "avg_SOT": 4.43,
+      "league": "Pro League"
+    },
+    "Estoril": {
+      "matches": 13,
+      "avg_xG": 1.52,
+      "avg_xGA": 1.73,
+      "avg_GF": 0.62,
+      "avg_GA": 1.77,
+      "avg_SOT": 4.38,
+      "league": "Primeira Liga"
+    },
+    "Famalicao": {
+      "matches": 14,
+      "avg_xG": 1.18,
+      "avg_xGA": 1.31,
+      "avg_GF": 1.43,
+      "avg_GA": 1.5,
+      "avg_SOT": 3.43,
+      "league": "Primeira Liga"
+    },
+    "Maritimo": {
+      "matches": 13,
+      "avg_xG": 1.25,
+      "avg_xGA": 1.81,
+      "avg_GF": 1.0,
+      "avg_GA": 2.15,
+      "avg_SOT": 3.38,
+      "league": "Primeira Liga"
+    },
+    "Casa Pia": {
+      "matches": 14,
+      "avg_xG": 1.1,
+      "avg_xGA": 1.83,
+      "avg_GF": 0.64,
+      "avg_GA": 1.71,
+      "avg_SOT": 2.93,
+      "league": "Primeira Liga"
+    },
+    "Guimaraes": {
+      "matches": 14,
+      "avg_xG": 1.65,
+      "avg_xGA": 1.03,
+      "avg_GF": 1.0,
+      "avg_GA": 1.0,
+      "avg_SOT": 4.21,
+      "league": "Primeira Liga"
+    },
+    "Arouca": {
+      "matches": 14,
+      "avg_xG": 1.27,
+      "avg_xGA": 1.48,
+      "avg_GF": 1.14,
+      "avg_GA": 0.86,
+      "avg_SOT": 3.64,
+      "league": "Primeira Liga"
+    },
+    "Estrela": {
+      "matches": 14,
+      "avg_xG": 1.29,
+      "avg_xGA": 1.62,
+      "avg_GF": 1.5,
+      "avg_GA": 1.86,
+      "avg_SOT": 3.57,
+      "league": "Primeira Liga"
+    },
+    "Sp Lisbon": {
+      "matches": 14,
+      "avg_xG": 2.0,
+      "avg_xGA": 1.09,
+      "avg_GF": 2.21,
+      "avg_GA": 1.07,
+      "avg_SOT": 6.07,
+      "league": "Primeira Liga"
+    },
+    "Porto": {
+      "matches": 14,
+      "avg_xG": 2.11,
+      "avg_xGA": 1.07,
+      "avg_GF": 2.43,
+      "avg_GA": 0.64,
+      "avg_SOT": 6.43,
+      "league": "Primeira Liga"
+    },
+    "Alverca": {
+      "matches": 14,
+      "avg_xG": 1.42,
+      "avg_xGA": 1.5,
+      "avg_GF": 1.5,
+      "avg_GA": 1.43,
+      "avg_SOT": 4.07,
+      "league": "Primeira Liga"
+    },
+    "Benfica": {
+      "matches": 14,
+      "avg_xG": 2.29,
+      "avg_xGA": 0.96,
+      "avg_GF": 2.93,
+      "avg_GA": 0.86,
+      "avg_SOT": 6.64,
+      "league": "Primeira Liga"
+    },
+    "Academico Viseu": {
+      "matches": 14,
+      "avg_xG": 1.36,
+      "avg_xGA": 1.9,
+      "avg_GF": 1.29,
+      "avg_GA": 1.36,
+      "avg_SOT": 3.86,
+      "league": "Primeira Liga"
+    },
+    "Gil Vicente": {
+      "matches": 14,
+      "avg_xG": 1.39,
+      "avg_xGA": 1.2,
+      "avg_GF": 1.0,
+      "avg_GA": 1.0,
+      "avg_SOT": 3.57,
+      "league": "Primeira Liga"
+    },
+    "Rio Ave": {
+      "matches": 14,
+      "avg_xG": 1.05,
+      "avg_xGA": 1.76,
+      "avg_GF": 0.93,
+      "avg_GA": 1.93,
+      "avg_SOT": 3.29,
+      "league": "Primeira Liga"
+    },
+    "Moreirense": {
+      "matches": 14,
+      "avg_xG": 1.05,
+      "avg_xGA": 1.68,
+      "avg_GF": 1.21,
+      "avg_GA": 1.86,
+      "avg_SOT": 2.93,
+      "league": "Primeira Liga"
+    },
+    "Sp Braga": {
+      "matches": 14,
+      "avg_xG": 1.58,
+      "avg_xGA": 1.15,
+      "avg_GF": 1.36,
+      "avg_GA": 1.21,
+      "avg_SOT": 4.21,
+      "league": "Primeira Liga"
+    },
+    "Santa Clara": {
+      "matches": 14,
+      "avg_xG": 1.38,
+      "avg_xGA": 1.18,
+      "avg_GF": 1.43,
+      "avg_GA": 0.86,
+      "avg_SOT": 3.57,
+      "league": "Primeira Liga"
+    },
+    "Nacional": {
+      "matches": 14,
+      "avg_xG": 1.15,
+      "avg_xGA": 1.82,
+      "avg_GF": 1.0,
+      "avg_GA": 1.71,
+      "avg_SOT": 3.21,
+      "league": "Primeira Liga"
+    },
+    "Galatasaray": {
+      "matches": 15,
+      "avg_xG": 2.43,
+      "avg_xGA": 1.28,
+      "avg_GF": 2.47,
+      "avg_GA": 1.27,
+      "avg_SOT": 7.13,
+      "league": "Super Lig"
+    },
+    "Corum": {
+      "matches": 15,
+      "avg_xG": 1.64,
+      "avg_xGA": 1.74,
+      "avg_GF": 1.53,
+      "avg_GA": 2.2,
+      "avg_SOT": 4.87,
+      "league": "Super Lig"
+    },
+    "Kasimpasa": {
+      "matches": 15,
+      "avg_xG": 1.48,
+      "avg_xGA": 1.59,
+      "avg_GF": 1.53,
+      "avg_GA": 1.07,
+      "avg_SOT": 4.33,
+      "league": "Super Lig"
+    },
+    "Trabzonspor": {
+      "matches": 15,
+      "avg_xG": 2.03,
+      "avg_xGA": 1.73,
+      "avg_GF": 2.13,
+      "avg_GA": 0.73,
+      "avg_SOT": 6.33,
+      "league": "Super Lig"
+    },
+    "Konyaspor": {
+      "matches": 15,
+      "avg_xG": 1.19,
+      "avg_xGA": 1.5,
+      "avg_GF": 0.87,
+      "avg_GA": 1.47,
+      "avg_SOT": 3.27,
+      "league": "Super Lig"
+    },
+    "Rizespor": {
+      "matches": 15,
+      "avg_xG": 1.83,
+      "avg_xGA": 1.58,
+      "avg_GF": 1.47,
+      "avg_GA": 1.4,
+      "avg_SOT": 5.27,
+      "league": "Super Lig"
+    },
+    "Gaziantep": {
+      "matches": 15,
+      "avg_xG": 1.43,
+      "avg_xGA": 1.56,
+      "avg_GF": 0.73,
+      "avg_GA": 1.8,
+      "avg_SOT": 3.6,
+      "league": "Super Lig"
+    },
+    "Alanyaspor": {
+      "matches": 15,
+      "avg_xG": 1.2,
+      "avg_xGA": 1.69,
+      "avg_GF": 0.87,
+      "avg_GA": 1.67,
+      "avg_SOT": 3.2,
+      "league": "Super Lig"
+    },
+    "Genclerbirligi": {
+      "matches": 15,
+      "avg_xG": 1.24,
+      "avg_xGA": 2.03,
+      "avg_GF": 1.0,
+      "avg_GA": 1.73,
+      "avg_SOT": 3.33,
+      "league": "Super Lig"
+    },
+    "Fenerbahce": {
+      "matches": 15,
+      "avg_xG": 2.31,
+      "avg_xGA": 1.62,
+      "avg_GF": 2.6,
+      "avg_GA": 1.0,
+      "avg_SOT": 7.13,
+      "league": "Super Lig"
+    },
+    "Buyuksehyr": {
+      "matches": 15,
+      "avg_xG": 1.6,
+      "avg_xGA": 1.62,
+      "avg_GF": 2.0,
+      "avg_GA": 1.6,
+      "avg_SOT": 4.6,
+      "league": "Super Lig"
+    },
+    "Kocaelispor": {
+      "matches": 15,
+      "avg_xG": 1.6,
+      "avg_xGA": 1.44,
+      "avg_GF": 1.33,
+      "avg_GA": 0.93,
+      "avg_SOT": 4.73,
+      "league": "Super Lig"
+    },
+    "Amedspor": {
+      "matches": 15,
+      "avg_xG": 1.81,
+      "avg_xGA": 1.4,
+      "avg_GF": 2.33,
+      "avg_GA": 1.27,
+      "avg_SOT": 5.27,
+      "league": "Super Lig"
+    },
+    "Erzurumspor": {
+      "matches": 15,
+      "avg_xG": 1.18,
+      "avg_xGA": 1.72,
+      "avg_GF": 0.8,
+      "avg_GA": 1.6,
+      "avg_SOT": 3.27,
+      "league": "Super Lig"
+    },
+    "Besiktas": {
+      "matches": 15,
+      "avg_xG": 2.27,
+      "avg_xGA": 1.23,
+      "avg_GF": 2.47,
+      "avg_GA": 1.2,
+      "avg_SOT": 7.0,
+      "league": "Super Lig"
+    },
+    "Eyupspor": {
+      "matches": 15,
+      "avg_xG": 1.07,
+      "avg_xGA": 2.02,
+      "avg_GF": 0.27,
+      "avg_GA": 2.67,
+      "avg_SOT": 2.87,
+      "league": "Super Lig"
+    },
+    "Samsunspor": {
+      "matches": 15,
+      "avg_xG": 1.36,
+      "avg_xGA": 2.08,
+      "avg_GF": 1.27,
+      "avg_GA": 2.4,
+      "avg_SOT": 3.67,
+      "league": "Super Lig"
+    },
+    "Goztep": {
+      "matches": 15,
+      "avg_xG": 1.84,
+      "avg_xGA": 1.68,
+      "avg_GF": 1.8,
+      "avg_GA": 1.47,
+      "avg_SOT": 5.33,
+      "league": "Super Lig"
+    }
+  }
 }

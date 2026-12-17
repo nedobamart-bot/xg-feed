@@ -1,100 +1,111 @@
+import csv
+import io
 import json
-import re
-import sys
+from collections import defaultdict
 from datetime import datetime, timezone
-from curl_cffi import requests
+import urllib.request
 
-LEAGUES = ["EPL", "La_liga", "Bundesliga", "Serie_A", "Ligue_1"]
-# Elsődleges aktuális szezon, fallback előző szezon ligánként.
-# Understat szezonjelölés: kezdő év (2026 = 2026/27).
-SEASONS = ["2026", "2025"]
-PLACEHOLDER_MARKERS = ("We will come back soon", "will come back soon")
+# 2026/27-es szezon kódja a football-data.co.uk-n: 2627
+SEASON = "2627"
+
+LEAGUES = {
+    "E0": "Premier League",
+    "SP1": "La Liga",
+    "D1": "Bundesliga",
+    "I1": "Serie A",
+    "F1": "Ligue 1",
+    "N1": "Eredivisie",
+    "B1": "Pro League",
+    "P1": "Primeira Liga",
+    "T1": "Super Lig",
+}
 
 
-def parse_teams_data(html: str, league: str) -> dict:
-    for marker in PLACEHOLDER_MARKERS:
-        if marker in html:
-            raise ValueError(f"Understat placeholder oldal ({marker!r}), teamsData nincs.")
-    match = re.search(r"teamsData\s*=\s*JSON\.parse\('([^']+)'\)", html)
-    if not match:
-        match = re.search(r'teamsData\s*=\s*JSON\.parse\("([^"]+)"\)', html)
-    if not match:
-        raise ValueError(f"Nem található teamsData a(z) {league} oldalon "
-                         f"(html {len(html)} byte).")
-    raw = match.group(1).encode("utf-8").decode("unicode_escape")
-    try:
-        raw = raw.encode("latin-1").decode("utf-8")
-    except (UnicodeEncodeError, UnicodeDecodeError):
-        pass
-    teams_raw = json.loads(raw)
+def fetch_csv(league_code: str, season: str):
+    url = f"https://www.football-data.co.uk/mmz4281/{season}/{league_code}.csv"
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        text = resp.read().decode("utf-8-sig", errors="replace")
+    return list(csv.DictReader(io.StringIO(text)))
 
-    parsed_teams = {}
-    for _, team in teams_raw.items():
-        name = team["title"]
-        history = team.get("history", [])
-        n = len(history)
+
+def main():
+    stats = defaultdict(lambda: {"matches": 0, "gf": 0, "ga": 0, "sot_f": 0, "sot_a": 0, "sh_f": 0, "sh_a": 0, "league": ""})
+
+    for code, league_name in LEAGUES.items():
+        try:
+            rows = fetch_csv(code, SEASON)
+            count = 0
+            for r in rows:
+                ht = r.get("HomeTeam", "").strip()
+                at = r.get("AwayTeam", "").strip()
+                if not ht or not at or r.get("FTHG", "") == "":
+                    continue
+                try:
+                    fthg, ftag = int(r["FTHG"]), int(r["FTAG"])
+                    hs, as_ = int(r.get("HS", 0) or 0), int(r.get("AS", 0) or 0)
+                    hst, ast = int(r.get("HST", 0) or 0), int(r.get("AST", 0) or 0)
+                except ValueError:
+                    continue
+
+                for team, gf, ga, shf, sha, sotf, sota in [
+                    (ht, fthg, ftag, hs, as_, hst, ast),
+                    (at, ftag, fthg, as_, hs, ast, hst),
+                ]:
+                    s = stats[team]
+                    s["matches"] += 1
+                    s["gf"] += gf
+                    s["ga"] += ga
+                    s["sh_f"] += shf
+                    s["sh_a"] += sha
+                    s["sot_f"] += sotf
+                    s["sot_a"] += sota
+                    s["league"] = league_name
+                count += 1
+            print(f"[OK] {league_name} ({code}): {count} meccs feldolgozva.")
+        except Exception as e:
+            print(f"[HIBA] {league_name} ({code}): {e}")
+
+    teams_out = {}
+    for team, s in stats.items():
+        n = s["matches"]
         if n == 0:
             continue
-        avg_xg = round(sum(float(m["xG"]) for m in history) / n, 2)
-        avg_xga = round(sum(float(m["xGA"]) for m in history) / n, 2)
-        parsed_teams[name] = {
+        # Proxy xG képlet: SOT * 0.25 + (off-target lövés) * 0.05
+        avg_sot_f = s["sot_f"] / n
+        avg_sot_a = s["sot_a"] / n
+        avg_sh_f = s["sh_f"] / n
+        avg_sh_a = s["sh_a"] / n
+
+        proxy_xg = round(avg_sot_f * 0.25 + max(0.0, avg_sh_f - avg_sot_f) * 0.05, 2)
+        proxy_xga = round(avg_sot_a * 0.25 + max(0.0, avg_sh_a - avg_sot_a) * 0.05, 2)
+
+        teams_out[team] = {
             "matches": n,
-            "avg_xG": avg_xg,
-            "avg_xGA": avg_xga,
-            "league": league,
+            "avg_xG": proxy_xg,
+            "avg_xGA": proxy_xga,
+            "avg_GF": round(s["gf"] / n, 2),
+            "avg_GA": round(s["ga"] / n, 2),
+            "avg_SOT": round(avg_sot_f, 2),
+            "league": s["league"],
         }
-    if not parsed_teams:
-        raise ValueError(f"teamsData megvan, de 0 csapat historyval ({league}).")
-    return parsed_teams
 
+    if not teams_out:
+        raise RuntimeError("0 csapat jött vissza a football-data.co.uk forrásból!")
 
-def fetch_league_xg(league: str, season: str) -> dict:
-    url = f"https://understat.com/league/{league}/{season}"
-    resp = requests.get(url, impersonate="chrome120", timeout=20)
-    resp.raise_for_status()
-    return parse_teams_data(resp.text, league)
-
-
-def main() -> int:
     output = {
         "updated_at": datetime.now(timezone.utc).isoformat(),
-        "source": "understat",
-        "season": SEASONS[0],
-        "league_seasons": {},
-        "errors": [],
-        "teams": {},
+        "source": "football-data.co.uk_proxy",
+        "season": SEASON,
+        "team_count": len(teams_out),
+        "teams": teams_out,
     }
-
-    for league in LEAGUES:
-        last_error = None
-        for season in SEASONS:
-            try:
-                teams = fetch_league_xg(league, season)
-            except Exception as e:
-                last_error = f"{league}/{season}: {e}"
-                print(f"[HIBA] {last_error}")
-                continue
-            for team in teams.values():
-                team["season"] = season
-            output["teams"].update(teams)
-            output["league_seasons"][league] = season
-            print(f"[OK] {league}/{season}: {len(teams)} csapat betöltve.")
-            last_error = None
-            break
-        if last_error:
-            output["errors"].append(last_error)
 
     with open("prematch_xg.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
 
-    print(f"Kész! Összesen {len(output['teams'])} csapat mentve -> prematch_xg.json")
-    if not output["teams"]:
-        # Üres eredmény nem lehet zöld workflow: hibajelzés kötelező.
-        print("[HIBA] 0 csapat minden ligában/szezonban, kilépés hibával.",
-              file=sys.stderr)
-        return 1
-    return 0
+    print(f"Kész! {len(teams_out)} csapat mentve -> prematch_xg.json")
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    main()

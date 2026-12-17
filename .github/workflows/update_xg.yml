@@ -1,24 +1,35 @@
 name: Update Pre-match xG
+
 on:
   schedule:
     - cron: "0 6 * * *"
   workflow_dispatch:
+  push:
+    paths:
+      - fetch_xg.py
+      - .github/workflows/update_xg.yml
+
 permissions:
   contents: write
+
 jobs:
   fetch-xg:
     runs-on: ubuntu-latest
     steps:
       - name: Repo letöltése
         uses: actions/checkout@v4
+
       - name: Python beállítása
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+
       - name: Függőségek telepítése
         run: pip install curl_cffi
+
       - name: xG adatok letöltése
         run: python fetch_xg.py
+
       - name: Friss JSON mentése a repóba
         run: |
           git config --global user.name "github-actions[bot]"

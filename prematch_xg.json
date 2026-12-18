@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:04:40.335620+00:00",
+  "updated_at": "2026-12-18T12:22:40.916621+00:00",
   "source": "football-data.co.uk_proxy",
   "season": "2627",
   "league_count": 38,
@@ -7042,50 +7042,6 @@
       "league": "Finnish Veikkausliiga",
       "tier": "extra"
     },
-    "Wisla Plock": {
-      "matches": 44,
-      "avg_xG": 0.95,
-      "avg_xGA": 1.39,
-      "avg_GF": 0.95,
-      "avg_GA": 1.39,
-      "avg_SOT": null,
-      "xg_method": "goals_fallback",
-      "league": "Polish Ekstraklasa",
-      "tier": "extra"
-    },
-    "Jagiellonia": {
-      "matches": 45,
-      "avg_xG": 1.47,
-      "avg_xGA": 1.22,
-      "avg_GF": 1.47,
-      "avg_GA": 1.22,
-      "avg_SOT": null,
-      "xg_method": "goals_fallback",
-      "league": "Polish Ekstraklasa",
-      "tier": "extra"
-    },
-    "Radomiak Radom": {
-      "matches": 44,
-      "avg_xG": 1.3,
-      "avg_xGA": 1.7,
-      "avg_GF": 1.3,
-      "avg_GA": 1.7,
-      "avg_SOT": null,
-      "xg_method": "goals_fallback",
-      "league": "Polish Ekstraklasa",
-      "tier": "extra"
-    },
-    "Piast Gliwice": {
-      "matches": 46,
-      "avg_xG": 1.52,
-      "avg_xGA": 1.37,
-      "avg_GF": 1.52,
-      "avg_GA": 1.37,
-      "avg_SOT": null,
-      "xg_method": "goals_fallback",
-      "league": "Polish Ekstraklasa",
-      "tier": "extra"
-    },
     "Arka Gdynia": {
       "matches": 26,
       "avg_xG": 1.12,
@@ -7120,11 +7076,11 @@
       "tier": "extra"
     },
     "Lech Poznan": {
-      "matches": 45,
-      "avg_xG": 2.04,
-      "avg_xGA": 1.16,
-      "avg_GF": 2.04,
-      "avg_GA": 1.16,
+      "matches": 46,
+      "avg_xG": 2.02,
+      "avg_xGA": 1.15,
+      "avg_GF": 2.02,
+      "avg_GA": 1.15,
       "avg_SOT": null,
       "xg_method": "goals_fallback",
       "league": "Polish Ekstraklasa",
@@ -7175,11 +7131,11 @@
       "tier": "extra"
     },
     "Pogon Szczecin": {
-      "matches": 43,
-      "avg_xG": 1.42,
-      "avg_xGA": 1.28,
-      "avg_GF": 1.42,
-      "avg_GA": 1.28,
+      "matches": 44,
+      "avg_xG": 1.39,
+      "avg_xGA": 1.27,
+      "avg_GF": 1.39,
+      "avg_GA": 1.27,
       "avg_SOT": null,
       "xg_method": "goals_fallback",
       "league": "Polish Ekstraklasa",
@@ -7218,6 +7174,28 @@
       "league": "Polish Ekstraklasa",
       "tier": "extra"
     },
+    "Jagiellonia": {
+      "matches": 45,
+      "avg_xG": 1.47,
+      "avg_xGA": 1.22,
+      "avg_GF": 1.47,
+      "avg_GA": 1.22,
+      "avg_SOT": null,
+      "xg_method": "goals_fallback",
+      "league": "Polish Ekstraklasa",
+      "tier": "extra"
+    },
+    "Wisla Plock": {
+      "matches": 44,
+      "avg_xG": 0.98,
+      "avg_xGA": 1.39,
+      "avg_GF": 0.98,
+      "avg_GA": 1.39,
+      "avg_SOT": null,
+      "xg_method": "goals_fallback",
+      "league": "Polish Ekstraklasa",
+      "tier": "extra"
+    },
     "GKS Katowice": {
       "matches": 43,
       "avg_xG": 1.74,
@@ -7229,12 +7207,34 @@
       "league": "Polish Ekstraklasa",
       "tier": "extra"
     },
+    "Piast Gliwice": {
+      "matches": 45,
+      "avg_xG": 1.56,
+      "avg_xGA": 1.38,
+      "avg_GF": 1.56,
+      "avg_GA": 1.38,
+      "avg_SOT": null,
+      "xg_method": "goals_fallback",
+      "league": "Polish Ekstraklasa",
+      "tier": "extra"
+    },
     "Cracovia": {
       "matches": 44,
       "avg_xG": 1.07,
       "avg_xGA": 1.41,
       "avg_GF": 1.07,
       "avg_GA": 1.41,
+      "avg_SOT": null,
+      "xg_method": "goals_fallback",
+      "league": "Polish Ekstraklasa",
+      "tier": "extra"
+    },
+    "Radomiak Radom": {
+      "matches": 43,
+      "avg_xG": 1.3,
+      "avg_xGA": 1.74,
+      "avg_GF": 1.3,
+      "avg_GA": 1.74,
       "avg_SOT": null,
       "xg_method": "goals_fallback",
       "league": "Polish Ekstraklasa",
@@ -8989,50 +8989,6 @@
       "league": "USA MLS",
       "tier": "extra"
     },
-    "Yokohama F. Marinos": {
-      "matches": 42,
-      "avg_xG": 1.48,
-      "avg_xGA": 1.02,
-      "avg_GF": 1.48,
-      "avg_GA": 1.02,
-      "avg_SOT": null,
-      "xg_method": "goals_fallback",
-      "league": "Japanese J1 League",
-      "tier": "extra"
-    },
-    "Vissel Kobe": {
-      "matches": 41,
-      "avg_xG": 1.46,
-      "avg_xGA": 0.95,
-      "avg_GF": 1.46,
-      "avg_GA": 0.95,
-      "avg_SOT": null,
-      "xg_method": "goals_fallback",
-      "league": "Japanese J1 League",
-      "tier": "extra"
-    },
-    "Cerezo Osaka": {
-      "matches": 40,
-      "avg_xG": 1.43,
-      "avg_xGA": 1.75,
-      "avg_GF": 1.43,
-      "avg_GA": 1.75,
-      "avg_SOT": null,
-      "xg_method": "goals_fallback",
-      "league": "Japanese J1 League",
-      "tier": "extra"
-    },
-    "Avispa Fukuoka": {
-      "matches": 40,
-      "avg_xG": 0.88,
-      "avg_xGA": 1.35,
-      "avg_GF": 0.88,
-      "avg_GA": 1.35,
-      "avg_SOT": null,
-      "xg_method": "goals_fallback",
-      "league": "Japanese J1 League",
-      "tier": "extra"
-    },
     "Nagoya Grampus": {
       "matches": 40,
       "avg_xG": 1.1,
@@ -9067,10 +9023,10 @@
       "tier": "extra"
     },
     "Machida": {
-      "matches": 39,
-      "avg_xG": 1.77,
+      "matches": 40,
+      "avg_xG": 1.73,
       "avg_xGA": 0.85,
-      "avg_GF": 1.77,
+      "avg_GF": 1.73,
       "avg_GA": 0.85,
       "avg_SOT": null,
       "xg_method": "goals_fallback",
@@ -9110,12 +9066,34 @@
       "league": "Japanese J1 League",
       "tier": "extra"
     },
+    "Vissel Kobe": {
+      "matches": 40,
+      "avg_xG": 1.45,
+      "avg_xGA": 0.95,
+      "avg_GF": 1.45,
+      "avg_GA": 0.95,
+      "avg_SOT": null,
+      "xg_method": "goals_fallback",
+      "league": "Japanese J1 League",
+      "tier": "extra"
+    },
+    "Yokohama F. Marinos": {
+      "matches": 41,
+      "avg_xG": 1.49,
+      "avg_xGA": 1.0,
+      "avg_GF": 1.49,
+      "avg_GA": 1.0,
+      "avg_SOT": null,
+      "xg_method": "goals_fallback",
+      "league": "Japanese J1 League",
+      "tier": "extra"
+    },
     "Kashima Antlers": {
-      "matches": 39,
-      "avg_xG": 1.67,
-      "avg_xGA": 1.31,
-      "avg_GF": 1.67,
-      "avg_GA": 1.31,
+      "matches": 40,
+      "avg_xG": 1.65,
+      "avg_xGA": 1.27,
+      "avg_GF": 1.65,
+      "avg_GA": 1.27,
       "avg_SOT": null,
       "xg_method": "goals_fallback",
       "league": "Japanese J1 League",
@@ -9133,10 +9111,10 @@
       "tier": "extra"
     },
     "Kashiwa Reysol": {
-      "matches": 39,
-      "avg_xG": 1.92,
+      "matches": 40,
+      "avg_xG": 1.88,
       "avg_xGA": 1.1,
-      "avg_GF": 1.92,
+      "avg_GF": 1.88,
       "avg_GA": 1.1,
       "avg_SOT": null,
       "xg_method": "goals_fallback",
@@ -9199,11 +9177,33 @@
       "tier": "extra"
     },
     "Gamba Osaka": {
+      "matches": 40,
+      "avg_xG": 1.3,
+      "avg_xGA": 1.43,
+      "avg_GF": 1.3,
+      "avg_GA": 1.43,
+      "avg_SOT": null,
+      "xg_method": "goals_fallback",
+      "league": "Japanese J1 League",
+      "tier": "extra"
+    },
+    "Cerezo Osaka": {
       "matches": 39,
-      "avg_xG": 1.31,
-      "avg_xGA": 1.46,
-      "avg_GF": 1.31,
-      "avg_GA": 1.46,
+      "avg_xG": 1.41,
+      "avg_xGA": 1.79,
+      "avg_GF": 1.41,
+      "avg_GA": 1.79,
+      "avg_SOT": null,
+      "xg_method": "goals_fallback",
+      "league": "Japanese J1 League",
+      "tier": "extra"
+    },
+    "Avispa Fukuoka": {
+      "matches": 39,
+      "avg_xG": 0.9,
+      "avg_xGA": 1.33,
+      "avg_GF": 0.9,
+      "avg_GA": 1.33,
       "avg_SOT": null,
       "xg_method": "goals_fallback",
       "league": "Japanese J1 League",
